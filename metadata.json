@@ -1,0 +1,5 @@
+{
+  "name": "PDF to Excel AI Converter",
+  "description": "A powerful, free AI tool to extract tabular data from PDFs, visualize insights with charts, and export to Excel/CSV formats instantly.",
+  "requestFramePermissions": []
+}
